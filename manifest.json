@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "current": {
+    "version": "v1.0.0-rc.41-tokeness-intl.17",
+    "path": "releases/v1.0.0-rc.41-tokeness-intl.17"
+  },
+  "previous": {
     "version": "v1.0.0-rc.41-tokeness-intl.16",
     "path": "releases/v1.0.0-rc.41-tokeness-intl.16"
   },
-  "previous": {
-    "version": "v1.0.0-rc.40-tokeness-intl.15",
-    "path": "releases/v1.0.0-rc.40-tokeness-intl.15"
-  },
-  "source_commit": "a7e5df86a8a05c35550a0f34c0b3fbbe2b7346c4",
-  "generated_at": "2026-12-02T15:43:01Z"
+  "source_commit": "9c1fcda9a4cc2683a0dc6507793e2c45c2838d85",
+  "generated_at": "2026-12-06T02:07:16Z"
 }
